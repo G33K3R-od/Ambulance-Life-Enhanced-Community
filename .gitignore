@@ -1,0 +1,20 @@
+# Keep local research and builds out of the public documentation repository
+*.exe
+*.dll
+*.pdb
+*.pak
+*.ucas
+*.utoc
+*.uasset
+*.uexp
+*.ubulk
+*.usmap
+*.sav
+*.log
+.env*
+/dumps/
+/backups/
+/tmp/
+/tools/
+/reports/
+/local/
